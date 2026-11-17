@@ -1,8 +1,8 @@
 {
   "modules": {
-    "8bbfa2c7_d6367fb9.pyc": "64b76c8d2a9c9491c8df13d24a865736c56703ad3a93ff2ae62174e8abcc7708",
-    "94b92985_d94c8a8c.pyc": "23e8da37c8658f37a13ae18b1d9b359054e240b8a0835d9924e07ff7454589b0",
-    "94b92985_12e0e8fc.pyc": "930cce3131d820c085bac3255dd66e140eb000bfdc109d5f5a4128d49a9aa97e"
+    "8bbfa2c7_d6367fb9.pyc": "1e81723c1750955be4d40584036c15ef1bc166ab1713d1ab64b93a7782f59376",
+    "94b92985_d94c8a8c.pyc": "cf75971ef12aa0c0fd5ce46531e91e6a6d47e58edf63fbe9f4577da940bb73ee",
+    "94b92985_12e0e8fc.pyc": "c6fc911c10d4915afc42e7ac67ba2a4d7782f03b60203f49861cf310e0937c34"
   },
   "methods": {
     "OnLoginWebServer": "2cba7b01c3450973a39e87e2415adc125e31ffd6552cd3361c5dd2a1797cd7aa",
@@ -12,13 +12,13 @@
   },
   "target_execution": false,
   "engine": "3.10.5.301327",
-  "patch": "3.10.15.301976",
-  "resources_hash": "a72549110aa25aadee47980bcebdd9e6",
-  "mcp_md5": "64d96723f961a90c9b1ace553c5bb4e4",
-  "mcp_sha256": "275ba6bb1f55ad44a5bda76355f33b9dd425f35bb50dfe936563bcb19095b5ec",
+  "patch": "3.10.19.302253",
+  "resources_hash": "916028ee5335965963f69f8ded338e42",
+  "mcp_md5": "e152366f76e232d9f4c4aefd918275dc",
+  "mcp_sha256": "b38182dcdd507a3e60ed5c956edaaeb9374f35bed4ebaa953c1ec779e67cba2d",
   "rn_present": false,
-  "recipe": "same-engine-selected-modules-manually-reviewed-31015-v1",
-  "review": "docs/MAINTENANCE_20261111.md",
+  "recipe": "same-engine-selected-modules-manually-reviewed-31019-v1",
+  "review": "docs/MAINTENANCE_20261118.md",
   "dynamic_check_template": "574eef18e0deb853d397c1344b805f513565623c9393c07511450b288bf8912a",
   "native_library_md5": "393dfdf6f78831f80a7e6aa305b21227",
   "native_library_sha256": "9644b5d4eba3862cfe51ad760da5dbc8d85cfd0423884a048ab2295da64040b8",
@@ -29,5 +29,5 @@
   "pad_full_block": true,
   "rental_protocol": 898,
   "game_version": "1.21.130",
-  "native_reference": "docs/MAINTENANCE_20261103.md"
+  "native_reference": "docs/MAINTENANCE_20261118.md"
 }

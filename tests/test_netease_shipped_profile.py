@@ -83,6 +83,7 @@ def test_verified_3942_patch_uses_fresh_resource_hash_in_signed_message():
 @pytest.mark.parametrize('patch,resources_hash,expected_sign', [
     ('3.10.12.301658','833f5404381fb9011189467a1a4e50d2','SSwioAnHS1IJt8pmkeT6ng=='),
     ('3.10.15.301976','a72549110aa25aadee47980bcebdd9e6','SXSMzQkPbTkJ/2uMkWwK3Q=='),
+    ('3.10.19.302253','916028ee5335965963f69f8ded338e42','SeAquAn7z20J645CkdjBsw=='),
 ])
 def test_3105_recipe_uses_its_own_native_hash_and_parameters(monkeypatch,patch,resources_hash,expected_sign):
     c = _client()

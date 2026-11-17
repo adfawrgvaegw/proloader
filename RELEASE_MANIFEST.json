@@ -9,7 +9,7 @@
       "mode": "0o644"
     },
     ".agents/skills/proloader-maintenance/assets/auth-baseline.json": {
-      "sha256": "32ade6338f0c5fee238f451d1e297dafe72dcb35f2f3e30c6f0af767d763a879",
+      "sha256": "3aa670c88e81822ecf010dd404fd6143d7bb57bb8be2e6291c67bb19b71dfeec",
       "mode": "0o644"
     },
     ".agents/skills/proloader-maintenance/assets/inspector-source.json": {
@@ -85,7 +85,7 @@
       "mode": "0o644"
     },
     "CHANGELOG.md": {
-      "sha256": "53cc3fa51db4f84a805c6025f8b7adba9054029b293a4fdc72c4612af29cc4d2",
+      "sha256": "71e8cdf32c059e2c0073b08d56d168437789d0d81e1d43e13cdf843938027fad",
       "mode": "0o644"
     },
     "LICENSE": {
@@ -97,15 +97,15 @@
       "mode": "0o644"
     },
     "MAINTAINERS.md": {
-      "sha256": "1b29d971dd32eb1fd5b02a923b3ed6d4c513567fbb1e9e845ff7bcd100b82c80",
+      "sha256": "6654411aed4f0afb3ec85701e206a1a04adc0fff3a84d55ef6d20c0e1c92f483",
       "mode": "0o644"
     },
     "README.md": {
-      "sha256": "def07e3ba5e3e1501dc41f481f193d4d6e996236bb435e107e431abe6863ea6e",
+      "sha256": "a0d0c1e7a556b4ab7d892f9ddad7cdc7d712422974400a6beac390519a4b2f33",
       "mode": "0o644"
     },
     "RELEASE_REVIEW.md": {
-      "sha256": "d310aabdbb3ec57eee30aa474e109aa5ed7a241fc2e35981def3a0eec0746b10",
+      "sha256": "f2347baeba8f72a327f8dcc783429770c7989090cf313e5dd8cf02db48bcb1e3",
       "mode": "0o644"
     },
     "SECURITY.md": {
@@ -140,6 +140,10 @@
       "sha256": "dcde54313cc2cda38f116f9ac3fad972881cd1d6004fa3adfdd162d77c0ee0b0",
       "mode": "0o644"
     },
+    "docs/MAINTENANCE_20261118.md": {
+      "sha256": "7239a5af9250fa35656f6b9c6859f1e6c6fde340a52a94022414f620ed0ee223",
+      "mode": "0o644"
+    },
     "docs/OTHER_NBT.md": {
       "sha256": "6500730e5673cbebfa06127227cbbb562dbfbc2456968c83fbe0d60212a50129",
       "mode": "0o644"
@@ -165,7 +169,7 @@
       "mode": "0o644"
     },
     "proloader/__init__.py": {
-      "sha256": "c850181038969bea693c0916d68006dc54d527620a67a326d2a0d40940b61a00",
+      "sha256": "3574286a21b92c6c4f2594125d0b4eecec3d22f12bf758209f8c2f69229b4fb0",
       "mode": "0o644"
     },
     "proloader/__main__.py": {
@@ -473,7 +477,7 @@
       "mode": "0o644"
     },
     "proloader/net/netease/pe_profiles.py": {
-      "sha256": "ec262b3d58ccc8ed77cff84f939b6d019150045fe6c9ca4289fe4cbd571c644a",
+      "sha256": "17f15b518af332ff63758de08f1886efe3ca3e076b98cd8ee0718dc89e1f32ce",
       "mode": "0o644"
     },
     "proloader/net/netease/rental_login.py": {
@@ -645,7 +649,7 @@
       "mode": "0o755"
     },
     "pyproject.toml": {
-      "sha256": "8eadda946a4dbbc8f11efb824a29087acc0cb1c33bb09d6a5fa3a521f9c95545",
+      "sha256": "fa8ede67a6ba5e8f6cce7afda7e86b4f0bde2e08ff0962963bc89b02e4745a78",
       "mode": "0o644"
     },
     "templates/snow_menu_v3/README.md": {
@@ -821,7 +825,7 @@
       "mode": "0o644"
     },
     "tests/test_mcp_check.py": {
-      "sha256": "1a0c12f79fae110390db7632de56ccc2cc2dd558a27ee66dc8c7e4e526b50be1",
+      "sha256": "c28b105d5df0521ececab8afd4020dd830c46467873de1e118ca457407822fdf",
       "mode": "0o644"
     },
     "tests/test_model.py": {
@@ -869,7 +873,7 @@
       "mode": "0o644"
     },
     "tests/test_netease_shipped_profile.py": {
-      "sha256": "342f9810662428a805529b21a186fa48e8032f53c1ade57341ab234c2656343d",
+      "sha256": "a23c2c9e3a263e64a0d072c20155458c8dfdbbeb5937e02ebe91a538824ce1ff",
       "mode": "0o644"
     },
     "tests/test_pipeline.py": {
@@ -7633,7 +7637,7 @@
       "mode": "0o644"
     },
     "tools/mcpcheck/main.go": {
-      "sha256": "906c616bde75945df3d2bcc6c7aa04262375062fa5d0e6e1740233439c15111b",
+      "sha256": "82f57aac3bbcbb18acebbeaf63334143671a4c7296758a553a182f3ea49edcad",
       "mode": "0o644"
     },
     "tools/mcpcheck/main_test.go": {

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 - 2026-11-18
+
+- Support the official NetEase 3.10.19.302253 patch with exact Android authentication and dynamic MCP version bindings.
+- Add offline regression cases for both bindings. See [maintenance and verification](docs/MAINTENANCE_20261118.md).
+
 ## 0.1.2 - 2026-11-11
 
 - Adapt exact 3.10.5 engine and 3.10.12/3.10.15 patch metadata with engine-specific native PE signatures.

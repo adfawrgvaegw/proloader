@@ -79,7 +79,7 @@ are retained in parsed mcstructure source but not restored by CommandBlockUpdate
 Other block entities are connected for preflight-supported plain containers and
 sign text/formatting. Arbitrary item tags, history and source automatic activation
 remain outside this delivery contract; keep unsupported counts visible.
-Version-specific connection evidence is recorded in docs/MAINTENANCE_20261111.md.
+Version-specific connection evidence is recorded in [the November 18 maintenance notes](docs/MAINTENANCE_20261118.md).
 Live trigger behavior and complex NBT delivery require their own acceptance.
 
 ## Build and verify

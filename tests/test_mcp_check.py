@@ -98,7 +98,7 @@ def test_unknown_code_profile_is_rejected_without_executing_it():
                                        unique_id=1,engine='3.9.15.297907',patch='3.9.43.301387'))
 
 
-@pytest.mark.parametrize('patch', ['3.10.12.301658','3.10.15.301976'])
+@pytest.mark.parametrize('patch', ['3.10.12.301658','3.10.15.301976','3.10.19.302253'])
 def test_3105_exact_pair_uses_same_reviewed_template_with_new_version_binding(patch):
     source = mcp_check.ROOT/'cache/local_repair_20261027/server_dynamic_current.hex'
     if not source.exists():pytest.skip('private delivered fixture absent')
